@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=F596B4&center=true&vCenter=true&width=640&lines=Welcome+to+my+nest+%F0%9F%90%A6;%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E4%B9%9F%E5%85%BB%E5%B0%8F%E9%B8%9F;iOS+%C2%B7+HarmonyOS+%C2%B7+Android+%C2%B7+Flutter;Code+by+day%2C+build+by+night" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=F596B4&center=true&vCenter=true&width=640&lines=Welcome+to+my+nest+%F0%9F%90%A6;%E5%86%99%E4%BB%A3%E7%A0%81%EF%BC%8C%E4%B9%9F%E5%85%BB%E5%B0%8F%E9%B8%9F;iOS+%C2%B7+HarmonyOS+%C2%B7+Android+%C2%B7+Flutter;React+Native+%C2%B7+Flutter+%C2%B7+Kotlin+%C2%B7+Swift;Code+by+day%2C+build+by+night" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -27,7 +27,7 @@
 - 🎓 南昌大学 **软件工程** 本科生（2024 级）
 - 💼 腾讯 **WXG 客户端开发**实习中，做**小游戏**与**广告**业务，折腾移动端性能与端侧智能
 - 📱 客户端三端：**Android / iOS / HarmonyOS（OpenHarmony）**
-- 🧰 主写 **Kotlin / Dart / Java**，也写 **TypeScript / C++ / Python**
+- 🧰 主写 **Kotlin / Swift / Dart / Java**，也写 **Objective-C / ArkTS / TypeScript / C++ / Python**
 - 🔭 兴趣：移动端开发 · 端侧 AI · 开源 · 偶尔写点东西
 - ⚡ 一句话：先把东西做出来，再让它变好
 
@@ -45,14 +45,28 @@
 <h3 align="center">🛠️ 技术栈</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,android,flutter,dart,java,ts,js,cpp,python,react,git,linux&perline=12" alt="Tech Stack" />
+  <sub>语言</sub><br/>
+  <img src="https://skillicons.dev/icons?i=kotlin,swift,java,cpp,dart,ts,js,python&perline=10" alt="Languages" />
 </div>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Objective--C-5B4034?style=for-the-badge&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/ArkTS-6C9CD3?style=for-the-badge&logo=harmonyos&logoColor=white" />
+</div>
+
+<div align="center">
+  <sub>平台与框架</sub><br/>
   <img src="https://img.shields.io/badge/iOS-5B4034?style=for-the-badge&logo=apple&logoColor=white" />
   <img src="https://img.shields.io/badge/HarmonyOS%20%2F%20OpenHarmony-6C9CD3?style=for-the-badge&logo=harmonyos&logoColor=white" />
   <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-7FB2E5?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F-07C160?style=for-the-badge&logo=wechat&logoColor=white" />
+</div>
+
+<div align="center">
+  <sub>工具</sub><br/>
+  <img src="https://skillicons.dev/icons?i=git,linux&perline=10" alt="Tools" />
 </div>
 
 <div align="center">
