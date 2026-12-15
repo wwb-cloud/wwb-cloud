@@ -35,10 +35,13 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=wwb-cloud&show_icons=true&theme=transparent&hide_border=true&locale=cn&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wwb-cloud&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="https://img.shields.io/github/followers/wwb-cloud?style=for-the-badge&logo=github&label=Followers&color=2F81F7" />
+<img src="https://img.shields.io/github/stars/wwb-cloud?style=for-the-badge&logo=github&label=Stars&color=2F81F7" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fwwb-cloud&query=%24.public_repos&style=for-the-badge&logo=github&label=Repos&color=2F81F7" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wwb-cloud&theme=react-dark&bg_color=transparent&hide_border=true&area=true" alt="Activity Graph" width="98%" />
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=wwb-cloud&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y-m-d&card_width=560" alt="GitHub Streak" />
 
 </div>
 
