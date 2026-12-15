@@ -11,7 +11,9 @@
 
 ---
 
-### 🐱 关于我
+### 🐦 关于我
+
+<img align="right" width="210" src="assets/rixing-bird.jpg" alt="日行一鸟" />
 
 - 🎓 南昌大学 软件工程 本科生（2024 级）
 - 💼 腾讯 WXG 客户端开发实习中，折腾移动端性能与端侧智能
@@ -65,5 +67,7 @@
 <a href="https://wwb-cloud.github.io/"><img src="https://img.shields.io/badge/Blog-2F81F7?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 
 <sub>✨ 保持好奇，保持动手。</sub>
+
+<sub>🐦 主页小鸟形象来自插画 IP「日行一鸟」（©RXYN），版权归原作者所有</sub>
 
 </div>
