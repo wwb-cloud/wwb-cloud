@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 36" width="280" height="36" role="img" aria-labelledby="title desc">
+<title id="title">写代码，也喜欢小鸟</title>
+<desc id="desc">iOS、OHOS、Android；React Native 与 Flutter。系统选择减少动态效果时，显示静态文字。</desc>
+<style>
+  :root { color-scheme: light dark; --ink: #8C405D; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #E1B0C3; } }
+  text { fill: var(--ink); font: 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .animated { display: none; }
+  .static { display: block; }
+  @media (prefers-reduced-motion: no-preference) {
+    .animated { display: block; }
+    .static { display: none; }
+    .reveal { animation: typing 5s steps(25, end) infinite; }
+    .line { opacity: 0; animation: line 15s step-end infinite; }
+    .second { animation-delay: 5s; }
+    .third { animation-delay: 10s; }
+  }
+  @keyframes typing { 0% { width: 0; } 40%, 85% { width: 264px; } 100% { width: 0; } }
+  @keyframes line { 0%, 32.9% { opacity: 1; } 33%, 100% { opacity: 0; } }
+</style>
+<defs><clipPath id="reveal"><rect class="reveal" x="8" y="0" width="264" height="36"/></clipPath></defs>
+<text class="static" x="140" y="24" text-anchor="middle">React Native · Flutter</text>
+<g class="animated" clip-path="url(#reveal)">
+  <text class="line" x="140" y="24" text-anchor="middle">写代码，也喜欢小鸟</text>
+  <text class="line second" x="140" y="24" text-anchor="middle">iOS · OHOS · Android</text>
+  <text class="line third" x="140" y="24" text-anchor="middle">React Native · Flutter</text>
+</g>
+</svg>
